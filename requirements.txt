@@ -1,0 +1,7 @@
+streamlit
+hmmlearn
+numpy
+pandas
+matplotlib
+seaborn
+openpyxl
